@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Residence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="#">
+            NOVA<span>RESIDENCE</span>
+        </a>
+
+        <div class="menu">
+            <a href="#">Strona główna</a>
+            <a href="#inwestycje">Inwestycje</a>
+            <a href="#oferty">Mieszkania</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-etykieta">
+                NOWY WYMIAR LUKSUSU
+            </span>
+
+            <h1>Nova Residence</h1>
+
+            <p>Wyjątkowe apartamenty w sercu Warszawy</p>
+
+            <button id="zobacz-mieszkania">
+                Zobacz mieszkania
+            </button>
+        </div>
+    </section>
+
+    <section id="inwestycje">
+        <h2>Nasze inwestycje</h2>
+
+        <img src="Apartamentowiec photo.jpg"
+             alt="Nowoczesny apartamentowiec">
+
+        <h3>Apartamenty Parkowe</h3>
+
+        <div class="opis-inwestycji">
+            <p>Mieszkania od 45 do 120 m²</p>
+
+            <p class="tekst-inwestycji">
+                Apartamenty Parkowe to połączenie nowoczesnej
+                architektury, elegancji i komfortu.
+                Odkryj wyjątkową przestrzeń do życia
+                w otoczeniu zieleni.
+            </p>
+
+            <a class="przycisk-inwestycji" href="#oferty">
+                Odkryj dostępne mieszkania →
+            </a>
+        </div>
+    </section>
+
+    <section id="oferty">
+
+        <h2>Dostępne mieszkania</h2>
+
+        <div class="filtry">
+
+            <div class="filtr">
+                <label for="filtr-ceny">Maksymalna cena:</label>
+
+                <select id="filtr-ceny">
+                    <option value="all">Wszystkie mieszkania</option>
+                    <option value="700000">Do 700 000 zł</option>
+                    <option value="900000">Do 900 000 zł</option>
+                    <option value="1300000">Do 1 300 000 zł</option>
+                </select>
+            </div>
+
+            <div class="filtr">
+                <label for="filtr-pokoi">Liczba pokoi:</label>
+
+                <select id="filtr-pokoi">
+                    <option value="all">Dowolna</option>
+                    <option value="2">2 pokoje</option>
+                    <option value="3">3 pokoje</option>
+                    <option value="4">4 pokoje</option>
+                </select>
+            </div>
+
+            <div class="filtr">
+                <label for="sortowanie">Sortuj według ceny:</label>
+
+                <select id="sortowanie">
+                    <option value="asc">Od najtańszego</option>
+                    <option value="desc">Od najdroższego</option>
+                </select>
+            </div>
+
+            <div class="filtr">
+                <label for="filtr-metraz">Metraż:</label>
+
+                <select id="filtr-metraz">
+                    <option value="all">Dowolny metraż</option>
+                    <option value="50">Do 50 m²</option>
+                    <option value="70">Do 70 m²</option>
+                    <option value="100">Do 100 m²</option>
+                </select>
+            </div>
+
+            <div class="filtr">
+                <label for="filtr-status">Dostępność:</label>
+
+                <select id="filtr-status">
+                    <option value="all">Wszystkie</option>
+                    <option value="dostepne">Dostępne</option>
+                    <option value="zarezerwowane">Zarezerwowane</option>
+                    <option value="sprzedane">Sprzedane</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button id="reset-filtrow" type="button">
+            Wyczyść filtry
+        </button>
+
+        <p id="licznik-mieszkan" role="status">
+            Znaleziono mieszkań: 3
+        </p>
+
+        <div class="mieszkania">
+
+            <div class="karta"
+                 data-numer="A01"
+                 data-cena="599000"
+                 data-metraz="45"
+                 data-pokoje="2"
+                 data-status="dostepne">
+
+                <img src="a01.jpg" alt="Wnętrze mieszkania A01">
+
+                <span class="status dostepne">
+                    Dostępne
+                </span>
+
+                <h3>Mieszkanie A01</h3>
+
+                <p class="opis-mieszkania">45 m² | 2 pokoje</p>
+
+                <h3 class="cena">599 000 zł</h3>
+
+                <p class="cena-za-metr"></p>
+
+                <button>Zobacz ofertę</button>
+
+            </div>
+
+            <div class="karta"
+                 data-numer="A02"
+                 data-cena="849000"
+                 data-metraz="65"
+                 data-pokoje="3"
+                 data-status="zarezerwowane">
+
+                <img src="a02.jpg" alt="Wnętrze mieszkania A02">
+
+                <span class="status zarezerwowane">
+                    Zarezerwowane
+                </span>
+
+                <h3>Mieszkanie A02</h3>
+
+                <p class="opis-mieszkania">65 m² | 3 pokoje</p>
+
+                <h3 class="cena">849 000 zł</h3>
+
+                <p class="cena-za-metr"></p>
+
+                <button>Zobacz ofertę</button>
+
+            </div>
+
+            <div class="karta"
+                 data-numer="A03"
+                 data-cena="1199000"
+                 data-metraz="95"
+                 data-pokoje="4"
+                 data-status="sprzedane">
+
+                <img src="a03.jpg" alt="Wnętrze mieszkania A03">
+
+                <span class="status sprzedane">
+                    Sprzedane
+                </span>
+
+                <h3>Mieszkanie A03</h3>
+
+                <p class="opis-mieszkania">95 m² | 4 pokoje</p>
+
+                <h3 class="cena">1 199 000 zł</h3>
+
+                <p class="cena-za-metr"></p>
+
+                <button>Zobacz ofertę</button>
+
+            </div>
+
+        </div>
+
+        <p id="brak-wynikow" hidden>
+            Nie znaleziono mieszkań spełniających Twoje wymagania.
+        </p>
+
+    </section>
+
+    <section class="zalety">
+
+        <span class="hero-etykieta">
+            POZNAJ NASZĄ INWESTYCJĘ
+        </span>
+
+        <h2>Dlaczego Nova Residence?</h2>
+
+        <div class="zalety-lista">
+
+            <div class="zaleta">
+
+                <span class="ikona-zalety">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </span>
+
+                <h3>Doskonała lokalizacja</h3>
+                <p>Blisko centrum Warszawy</p>
+
+            </div>
+
+            <div class="zaleta">
+
+                <span class="ikona-zalety">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m9 2-6 9h3l-5 7h16l-5-7h3L9 2Z"/>
+                        <path d="M9 18v4"/>
+                        <path d="m17 3 6 10h-3l3 5h-4"/>
+                        <path d="M19 18v4"/>
+                    </svg>
+                </span>
+
+                <h3>Zielona okolica</h3>
+                <p>Przestrzeń do odpoczynku</p>
+
+            </div>
+
+            <div class="zaleta">
+
+                <span class="ikona-zalety">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="4" y="3" width="16" height="19" rx="1"/>
+                        <path d="M8 7h1m6 0h1"/>
+                        <path d="M8 11h1m6 0h1"/>
+                        <path d="M8 15h1m6 0h1"/>
+                        <path d="M10 22v-4h4v4"/>
+                    </svg>
+                </span>
+
+                <h3>Nowoczesna architektura</h3>
+                <p>Elegancja i funkcjonalność</p>
+
+            </div>
+
+            <div class="zaleta">
+
+                <span class="ikona-zalety">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m3 11 3-7h12l3 7v9h-3v-3H6v3H3v-9Z"/>
+                        <path d="M3 11h18"/>
+                        <path d="M6 14h2m8 0h2"/>
+                    </svg>
+                </span>
+
+                <h3>Parking podziemny</h3>
+                <p>Komfort każdego dnia</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="kontakt">
+
+        <h2>Skontaktuj się z nami</h2>
+
+        <p>Znajdź swoje wymarzone mieszkanie w Nova Residence.</p>
+
+        <p>Formularz demonstracyjny – dane nie są wysyłane.</p>
+
+        <form id="formularz-kontaktowy">
+
+            <label for="imie">Imię i nazwisko</label>
+            <input id="imie"
+                   type="text"
+                   placeholder="Imię i nazwisko"
+                   required>
+
+            <label for="email">Adres e-mail</label>
+            <input id="email"
+                   type="email"
+                   placeholder="Twój adres e-mail"
+                   required>
+
+            <label for="telefon">Numer telefonu</label>
+            <input id="telefon"
+                   type="tel"
+                   placeholder="+48 000 000 000">
+
+            <label for="wybor-mieszkania">Wybierz mieszkanie</label>
+
+            <select id="wybor-mieszkania" required>
+                <option value="">Wybierz ofertę</option>
+                <option value="A01">Mieszkanie A01</option>
+                <option value="A02">Mieszkanie A02</option>
+                <option value="A03" disabled>
+                    Mieszkanie A03 – sprzedane
+                </option>
+            </select>
+
+            <label for="wiadomosc">Wiadomość</label>
+
+            <textarea id="wiadomosc"
+                      placeholder="Interesuje mnie zakup mieszkania..."
+                      required></textarea>
+
+            <button type="submit">Wyślij zapytanie</button>
+
+            <p id="status-formularza" role="status"></p>
+
+        </form>
+
+    </section>
+
+    <dialog id="okno-oferty">
+
+        <h2 id="nazwa-oferty"></h2>
+
+        <img id="zdjecie-oferty"
+             src="a01.jpg"
+             alt="Wnętrze mieszkania">
+
+        <p id="status-oferty"></p>
+        <p id="opis-oferty"></p>
+
+        <h3 id="cena-oferty"></h3>
+
+        <p id="metr-oferty"></p>
+
+        <button id="zapytaj-oferte">
+            Zapytaj o mieszkanie
+        </button>
+
+        <button id="zamknij-oferte">
+            Zamknij ofertę
+        </button>
+
+    </dialog>
+
+    <footer class="stopka">
+
+        <h2>NOVA RESIDENCE</h2>
+
+        <p>Nowy wymiar luksusu</p>
+
+        <div class="stopka-menu">
+            <a href="#">Strona główna</a>
+            <a href="#inwestycje">Inwestycje</a>
+            <a href="#oferty">Mieszkania</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+
+        <hr>
+
+        <p>© 2026 Nova Residence</p>
+
+        <p>Projekt demonstracyjny do portfolio.</p>
+
+    </footer>
+
+    <button id="powrot-gora"
+            aria-label="Wróć na górę"
+            hidden>↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
